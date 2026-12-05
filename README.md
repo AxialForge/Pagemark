@@ -1,19 +1,21 @@
 # Pagemark
 
-> **Our promise:** Pagemark never collects your data. No accounts, no ads, no tracking, no AI. Your books stay on your phone. [Read it in full](docs/PRIVACY.md#our-promise).
+<img src="docs/images/icon.png" width="96" align="right" alt="Pagemark icon">
 
-A private, fully local book tracker for Android (iOS planned): log what you read and listen to, rate it, and keep your thoughts — with nothing leaving your phone unless you choose.
+Pagemark is **a private, fully local book tracker for Android** (iOS planned). Log what you read and listen to, rate it, and keep your thoughts, with nothing leaving your phone unless you choose.
 
-<img src="assets/branding/logo.png" width="96" alt="Pagemark logo" />
+**[Website](https://axialforge.github.io/Pagemark/)** · **[Download the latest version](https://github.com/AxialForge/Pagemark/releases/latest)** · [Releases](https://github.com/AxialForge/Pagemark/releases) · [User manual](docs/release-package/USER_MANUAL.md)
 
-<p align="center">
-  <img src="docs/screenshots/library.jpg" width="190" alt="Library" />
-  <img src="docs/screenshots/book-reading.jpg" width="190" alt="Reading progress" />
-  <img src="docs/screenshots/stats-goal.jpg" width="190" alt="Stats" />
-  <img src="docs/screenshots/dark-library.jpg" width="190" alt="Dark theme" />
+<p>
+  <img src="docs/images/library.jpg" width="190" alt="Library">
+  <img src="docs/images/book-reading.jpg" width="190" alt="Reading progress">
+  <img src="docs/images/stats-goal.jpg" width="190" alt="Stats">
+  <img src="docs/images/dark-library.jpg" width="190" alt="Dark theme">
 </p>
 
 *Screenshots use sample books.*
+
+> **Our promise:** Pagemark never collects your data. No accounts, no ads, no tracking, no AI. Your books stay on your phone. [Read it in full](docs/PRIVACY.md#our-promise).
 
 ## Features
 
